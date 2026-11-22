@@ -18,6 +18,19 @@ Test the cloud-based interactive web application instantly with zero setup, or d
 > 📥 **Get the Full Excel Model:** [Download the Fully Unlocked Inventory Planning, Safety Stock & PO Decision Excel Template ↗](https://www.theseusworkshop.com/l/rklhag?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=demand-adaptive-inventory)  
 > ⚙️ **Replenishment Math:** [Jump to The Business Logic & Inventory Methodology](#the-business-logic--methodology)
 
+
+## Questions, Feedback & Product Updates
+
+This toolkit is designed around practical sku replenishment, demand velocity, safety stock and purchase-order cash exposure workflows. Feedback helps identify unclear assumptions, missing scenarios, calculation issues, and improvements to the decision process.
+
+- **Questions & workflow fit:** [Ask about 30/90-day sales velocity, demand volatility, safety stock, reorder point, supplier lead time, MOQ and case-pack rounding, in-transit inventory, committed stock, or open-to-buy calculations](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+- **Ideas & improvements:** [Suggest additional replenishment scenarios, supplier constraints, demand signals, inventory exceptions, or working-capital outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+- **Report a technical problem:** [Open the inventory-planning-reorder-point-excel issue form](https://github.com/HyVoid/inventory-planning-reorder-point-excel/issues/new?template=bug-report.yml).
+- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+Do not post customer-level sales exports, supplier account details, purchase contracts, confidential SKU pricing, warehouse credentials, platform tokens, or personally identifiable information. Use synthetic SKU codes, quantities, dates, and unit costs.
+Use the smallest reproducible example possible. Include the relevant worksheet, input field, date or scenario, and expected versus actual result. Browser demos and spreadsheet previews should be described separately from the downloadable Excel workbook when reporting an environment-specific issue.
+
 ---
 
 ## What It Helps You Track: Ecommerce Inventory Pain-Point to Solution Mapping
